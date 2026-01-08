@@ -31,6 +31,39 @@ Filament Advanced States delivers all of that in a clean, powerful package that 
 
 ---
 
+## Screenshots
+Click any screenshot to view it in full size (on GitHub and Filament Plugins).
+
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+    <img src="assets/screenshots/f3--states-b--260107-1518.png" width="250" alt="Advancced States list view - Light mode">  
+    <img src="assets/screenshots/f3--states-b--260107-1520.png" width="250" alt="Edit Advanced State - Light mode">  
+    <img src="assets/screenshots/f3--states-d--260107-1519.png" width="250" alt="Advancced States list view - Dark mode">  
+    <img src="assets/screenshots/f3--states-d--260107-1521.png" width="250" alt="Delete Advanced State - Dark mode">
+    <img src="assets/screenshots/f3--config-b--260107-1528.png" width="250" alt="Configuration Audit Log - Light mode">
+    <img src="assets/screenshots/f3--config-b--260107-1529.png" width="250" alt="Configuration Audit Entry - Light mode">
+    <img src="assets/screenshots/f4--config-b--260108-1323.png" width="250" alt="Configuration Audit Entry - Light mode">
+    <img src="assets/screenshots/f3--config-d--260107-1530.png" width="250" alt="Configuration Audit Entry - Dark mode">
+    <img src="assets/screenshots/f3--transitions-b--260107-1526.png" width="250" alt="Transitions Log - Light mode">
+    <img src="assets/screenshots/f3--transitions-b--260107-1527.png" width="250" alt="Transition Log Entry - Light mode">
+    <img src="assets/screenshots/f3--errors-d--260107-1531.png" width="250" alt="Advanced States Error Log - Dark mode">
+    <img src="assets/screenshots/f3--errors-d--260107-1532.png" width="250" alt="Error Log Entry - Dark mode">    
+    <img src="assets/screenshots/f3--errors-d--260107-1533.png" width="250" alt="Advanced States Error Log - Bulk actions - Dark mode">
+    <img src="assets/screenshots/f4--readme-customise-b--260108-1324.png" width="250" alt="README - Basic render - Light mode">
+    <img src="assets/screenshots/f3--orders-b--260107-1522.png" width="250" alt="Demo Orders list view - Light mode">
+    <img src="assets/screenshots/f3--orders-b--260107-1523.png" width="250" alt="Demo Order - Transition Rules - Light mode">
+    <img src="assets/screenshots/f3--orders-d--260107-1525.png" width="250" alt="Demo Order - Action confirmation modal - Dark mode">
+    <img src="assets/screenshots/f4--orders-d--260108-1322.png" width="250" alt="Demo Order - Transition Rules - Dark mode">    
+    <img src="assets/screenshots/f3--payments-b--260107-1524.png" width="250" alt="Demo Payments - Transition State - Light mode">
+    <img src="assets/screenshots/f3--payments-b--260107-1535.png" width="250" alt="Demo Payments - Refund Payment modal - Light mode">
+    <img src="assets/screenshots/f3--payments-d--260107-1534.png" width="250" alt="Demo Payment Transition Rules - Dark mode">
+    <img src="assets/screenshots/phpstorm--package-folder-structure-01.png" width="250" alt="Package folder structure">  
+    <img src="assets/screenshots/phpstorm--running-install-cmd.png" width="250" alt="Running Demo install Artisan command">
+    <img src="assets/screenshots/phpstorm--running-uninstall-cmd.png" width="250" alt="Running Demo uninstall Artisan command">
+</div>
+
+
+---
+
 ## 🚀 Key Capabilities
 
 ### 🔁 True Multi-Path State Transitions
@@ -3836,8 +3869,30 @@ When opening an issue, please include:
 - Laravel version
 - Clear steps to reproduce (if applicable)
 
-General questions and feature requests are handled on a **best-effort basis**.  
+**Response time:** typically **2–5 business days**, handled on a **best-effort basis** (no guaranteed SLA).
+
+General questions and feature requests are also handled on a best-effort basis.  
+Priority support, guaranteed response times, and fixes are available only under **Enterprise agreements**.
+
 Custom features, client-specific changes, or bespoke integrations are offered as **separate paid work**.
+
+### Scope of support
+
+Support covers **bug fixes and issues within the plugin itself only**.
+
+It does **not** include:
+- Debugging or reviewing client projects
+- Investigating application-specific logic, data, or architecture
+- General Laravel or Filament usage guidance
+- Step-by-step assistance on how to implement or integrate the plugin
+
+The plugin is provided with **extensive documentation and examples**, which are expected to be followed.
+
+Support does not include guaranteed response times, priority handling, or emergency fixes.
+
+Support is limited to officially supported Laravel, PHP, and Filament versions as documented.
+
+Support is provided per licence holder and does not extend to end-clients or third-party teams.
 
 
 ## License

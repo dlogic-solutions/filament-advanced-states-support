@@ -35,32 +35,31 @@ Filament Advanced States delivers all of that in a clean, powerful package that 
 Click any screenshot to view it in full size (on GitHub and Filament Plugins).
 
 <div style="display:flex;flex-wrap:wrap;gap:12px">
-    <img src="assets/screenshots/f3--states-b--260107-1518.png" width="250" alt="Advancced States list view - Light mode">  
-    <img src="assets/screenshots/f3--states-b--260107-1520.png" width="250" alt="Edit Advanced State - Light mode">  
-    <img src="assets/screenshots/f3--states-d--260107-1519.png" width="250" alt="Advancced States list view - Dark mode">  
-    <img src="assets/screenshots/f3--states-d--260107-1521.png" width="250" alt="Delete Advanced State - Dark mode">
-    <img src="assets/screenshots/f3--config-b--260107-1528.png" width="250" alt="Configuration Audit Log - Light mode">
-    <img src="assets/screenshots/f3--config-b--260107-1529.png" width="250" alt="Configuration Audit Entry - Light mode">
-    <img src="assets/screenshots/f4--config-b--260108-1323.png" width="250" alt="Configuration Audit Entry - Light mode">
-    <img src="assets/screenshots/f3--config-d--260107-1530.png" width="250" alt="Configuration Audit Entry - Dark mode">
-    <img src="assets/screenshots/f3--transitions-b--260107-1526.png" width="250" alt="Transitions Log - Light mode">
-    <img src="assets/screenshots/f3--transitions-b--260107-1527.png" width="250" alt="Transition Log Entry - Light mode">
-    <img src="assets/screenshots/f3--errors-d--260107-1531.png" width="250" alt="Advanced States Error Log - Dark mode">
-    <img src="assets/screenshots/f3--errors-d--260107-1532.png" width="250" alt="Error Log Entry - Dark mode">    
-    <img src="assets/screenshots/f3--errors-d--260107-1533.png" width="250" alt="Advanced States Error Log - Bulk actions - Dark mode">
-    <img src="assets/screenshots/f4--readme-customise-b--260108-1324.png" width="250" alt="README - Basic render - Light mode">
-    <img src="assets/screenshots/f3--orders-b--260107-1522.png" width="250" alt="Demo Orders list view - Light mode">
-    <img src="assets/screenshots/f3--orders-b--260107-1523.png" width="250" alt="Demo Order - Transition Rules - Light mode">
-    <img src="assets/screenshots/f3--orders-d--260107-1525.png" width="250" alt="Demo Order - Action confirmation modal - Dark mode">
-    <img src="assets/screenshots/f4--orders-d--260108-1322.png" width="250" alt="Demo Order - Transition Rules - Dark mode">    
-    <img src="assets/screenshots/f3--payments-b--260107-1524.png" width="250" alt="Demo Payments - Transition State - Light mode">
-    <img src="assets/screenshots/f3--payments-b--260107-1535.png" width="250" alt="Demo Payments - Refund Payment modal - Light mode">
-    <img src="assets/screenshots/f3--payments-d--260107-1534.png" width="250" alt="Demo Payment Transition Rules - Dark mode">
-    <img src="assets/screenshots/phpstorm--package-folder-structure-01.png" width="250" alt="Package folder structure">  
-    <img src="assets/screenshots/phpstorm--running-install-cmd.png" width="250" alt="Running Demo install Artisan command">
-    <img src="assets/screenshots/phpstorm--running-uninstall-cmd.png" width="250" alt="Running Demo uninstall Artisan command">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--states-b--260107-1518.png" width="250" alt="Advanced States list view – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--states-b--260107-1520.png" width="250" alt="Edit Advanced State – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--states-d--260107-1519.png" width="250" alt="Advanced States list view – Dark mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--states-d--260107-1521.png" width="250" alt="Delete Advanced State – Dark mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--config-b--260107-1528.png" width="250" alt="Configuration Audit Log – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--config-b--260107-1529.png" width="250" alt="Configuration Audit Entry – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f4--config-b--260108-1323.png" width="250" alt="Configuration Audit Entry – Filament v4 – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--config-d--260107-1530.png" width="250" alt="Configuration Audit Entry – Dark mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--transitions-b--260107-1526.png" width="250" alt="Transitions Log – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--transitions-b--260107-1527.png" width="250" alt="Transition Log Entry – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--errors-d--260107-1531.png" width="250" alt="Advanced States Error Log – Dark mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--errors-d--260107-1532.png" width="250" alt="Error Log Entry – Dark mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--errors-d--260107-1533.png" width="250" alt="Advanced States Error Log – Bulk actions – Dark mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f4--readme-customise-b--260108-1324.png" width="250" alt="README render inside Filament – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--orders-b--260107-1522.png" width="250" alt="Demo Orders list view – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--orders-b--260107-1523.png" width="250" alt="Demo Order – Transition Rules – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--orders-d--260107-1525.png" width="250" alt="Demo Order – Action confirmation modal – Dark mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f4--orders-d--260108-1322.png" width="250" alt="Demo Order – Transition Rules – Filament v4 – Dark mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--payments-b--260107-1524.png" width="250" alt="Demo Payments – Transition State – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--payments-b--260107-1535.png" width="250" alt="Demo Payments – Refund Payment modal – Light mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/f3--payments-d--260107-1534.png" width="250" alt="Demo Payment – Transition Rules – Dark mode">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/phpstorm--package-folder-structure-01.png" width="250" alt="Package folder structure">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/phpstorm--running-install-cmd.png" width="250" alt="Running demo install Artisan command">
+  <img src="https://raw.githubusercontent.com/dlogic-solutions/filament-advanced-states-support/main/assets/screenshots/phpstorm--running-uninstall-cmd.png" width="250" alt="Running demo uninstall Artisan command">
 </div>
-
 
 ---
 
@@ -222,7 +221,7 @@ You can install the package via composer using a local path repository:
 Then require the package:
 
 ```bash
-composer require dlogic-solutions/filament-advanced-states:@dev
+composer require dlogic-solutions/filament-advanced-states
 ```
 
 ### Publishing Configuration
@@ -743,6 +742,179 @@ class Order extends Model
 }
 ```
 
+---
+
+#### Checking State Values in Your Code
+
+**IMPORTANT:** The `state` attribute is a `DynamicAdvancedState` **object**, not a string. Direct string comparisons will **always fail**.
+
+##### ❌ Common Mistakes (These Don't Work):
+
+```php
+// ❌ WRONG - Will always be false
+if ($order->state === 'pending') {
+    // This code will NEVER run
+}
+
+// ❌ WRONG - Will always be false
+if ($order->state == 'shipped') {
+    // This code will NEVER run
+}
+
+// ❌ WRONG - Will not find the object in the array
+if (in_array($order->state, ['pending', 'processing'])) {
+    // This code will NEVER run
+}
+
+// ❌ WRONG - Filament action will never show
+Tables\Actions\Action::make('ship')
+    ->visible(fn ($record) => $record->state === 'processing')  // Never true!
+```
+
+**Why This Happens:**
+
+The `HasAdvancedStates` trait automatically casts the `state` column to a `DynamicAdvancedState` object using Laravel's attribute casting. When you access `$model->state`, you get an object, not a string.
+
+##### ✅ Correct Methods:
+
+The `HasAdvancedStates` trait provides helper methods for state checking:
+
+**Method 1: Use `isState(string $stateIdentifier)`**
+
+```php
+// ✅ CORRECT
+if ($order->isState('pending')) {
+    // This works!
+}
+
+// ✅ CORRECT - Filament action visibility
+Tables\Actions\Action::make('ship')
+    ->visible(fn ($record) => $record->isState('processing'))
+```
+
+**Method 2: Use `getCurrentState()`**
+
+```php
+// ✅ CORRECT
+if ($order->getCurrentState() === 'pending') {
+    // This works!
+}
+
+// ✅ CORRECT - Multiple states check
+if (in_array($order->getCurrentState(), ['pending', 'processing'])) {
+    // This works!
+}
+```
+
+**Method 3: Use `isNotState(string $stateIdentifier)`**
+
+```php
+// ✅ CORRECT - Check if NOT in a specific state
+if ($order->isNotState('cancelled')) {
+    // This works!
+}
+```
+
+##### Complete Examples:
+
+**Example 1: Filament Table Actions with State-Based Visibility**
+
+```php
+use Filament\Tables;
+
+Tables\Actions\ActionGroup::make([
+    Tables\Actions\Action::make('approve')
+        ->visible(fn ($record) => $record->isState('pending'))
+        ->action(fn ($record) => $record->transitionTo('approved')),
+
+    Tables\Actions\Action::make('ship')
+        ->visible(fn ($record) => $record->isState('approved'))
+        ->action(fn ($record) => $record->transitionTo('shipped')),
+
+    Tables\Actions\Action::make('cancel')
+        ->visible(fn ($record) => !in_array($record->getCurrentState(), ['shipped', 'cancelled']))
+        ->color('danger')
+        ->action(fn ($record) => $record->transitionTo('cancelled')),
+]);
+```
+
+**Example 2: Custom Logic in Controllers**
+
+```php
+public function processOrder(Order $order)
+{
+    // ✅ CORRECT - Using isState()
+    if ($order->isState('pending')) {
+        $order->transitionTo('processing');
+        return redirect()->back()->with('success', 'Order is now being processed');
+    }
+
+    // ✅ CORRECT - Using getCurrentState()
+    if (in_array($order->getCurrentState(), ['processing', 'approved'])) {
+        // Process the order
+    }
+
+    return redirect()->back()->with('error', 'Order cannot be processed in current state');
+}
+```
+
+**Example 3: Blade Views**
+
+```blade
+@if($order->isState('pending'))
+    <span class="badge badge-warning">Awaiting Approval</span>
+@elseif($order->isState('approved'))
+    <span class="badge badge-success">Approved</span>
+@endif
+
+{{-- Using getCurrentState() --}}
+<p>Current status: {{ $order->getCurrentState() }}</p>
+```
+
+**Example 4: Query Scopes (Alternative Approach)**
+
+For database queries, use the provided query scopes instead of checking state values:
+
+```php
+// ✅ CORRECT - Using query scopes
+Order::whereState('pending')->get();
+Order::whereStateIn(['pending', 'processing'])->get();
+Order::whereStateNot('cancelled')->get();
+Order::whereStateNotIn(['cancelled', 'refunded'])->get();
+```
+
+##### Available State-Checking Methods:
+
+| Method | Return Type | Usage |
+|--------|-------------|-------|
+| `isState(string $state)` | `bool` | Check if model is in a specific state |
+| `isNotState(string $state)` | `bool` | Check if model is NOT in a specific state |
+| `getCurrentState()` | `string` | Get the current state identifier as a string |
+| `whereState(string $state)` | `Builder` | Query scope for filtering by state |
+| `whereStateIn(array $states)` | `Builder` | Query scope for filtering by multiple states |
+| `whereStateNot(string $state)` | `Builder` | Query scope for excluding a state |
+| `whereStateNotIn(array $states)` | `Builder` | Query scope for excluding multiple states |
+
+##### Troubleshooting:
+
+**Problem:** My Filament action never shows up, even though the record has the correct state
+
+**Cause:** You're using direct string comparison (`$record->state === 'some_state'`)
+
+**Solution:** Change to `$record->isState('some_state')` or `$record->getCurrentState() === 'some_state'`
+
+**Problem:** My `if` condition never evaluates to true
+
+**Cause:** Direct comparison with state object
+
+**Solution:** Use `isState()` or `getCurrentState()` methods
+
+**Problem:** How do I debug what state a model is actually in?
+
+**Solution:** Use `dd($model->getCurrentState())` or check the database column directly
+
+---
+
 #### Permission-Based Transition Actions
 
 Control which transition actions are available to different users:
@@ -1135,12 +1307,12 @@ Tables\Actions\Action::make('approve')
 
         // Junior managers can only approve pending orders under $1000
         if ($user?->hasRole('junior-manager')) {
-            return $record->state === 'pending' && $record->total_amount < 1000;
+            return $record->isState('pending') && $record->total_amount < 1000;
         }
 
         // Senior managers can approve any pending order
         if ($user?->hasRole('senior-manager')) {
-            return $record->state === 'pending';
+            return $record->isState('pending');
         }
 
         return false;
@@ -2050,6 +2222,163 @@ public function boot(): void
 }
 ```
 
+### IMPORTANT: Avoid Double-Registration of Listeners (Laravel 11+)
+
+The package dispatches `AdvancedStateTransitioned` and `AdvancedStateTransitioning` events that you can listen to for implementing side effects (like updating counters, sending notifications, or triggering workflows).
+
+Laravel 11 and Laravel 12 introduced **automatic event listener discovery**. If you place your listeners in the `app/Listeners/` directory, Laravel will automatically register them.
+
+**Common Mistake:** Manually registering listeners in `EventServiceProvider` or `AppServiceProvider` when Laravel already auto-discovered them.
+
+**Problem:** This causes listeners to be registered **twice**, which means:
+- Your listener will execute **twice** for every event
+- Counters will increment by 2 instead of 1
+- Duplicate notifications/records will be created
+- Side effects will occur multiple times
+
+**How to Check:**
+
+```bash
+php artisan event:list
+```
+
+Look for your event and ensure each listener appears **only once**:
+
+```
+✅ CORRECT (each listener appears once):
+DLogicSolutions\FilamentAdvancedStates\Events\AdvancedStateTransitioned
+  ⇂ App\Listeners\ApplicationHiredListener@handle
+  ⇂ App\Listeners\ApplicationRejectedListener@handle
+
+❌ WRONG (listeners are duplicated):
+DLogicSolutions\FilamentAdvancedStates\Events\AdvancedStateTransitioned
+  ⇂ App\Listeners\ApplicationHiredListener@handle
+  ⇂ App\Listeners\ApplicationRejectedListener@handle
+  ⇂ App\Listeners\ApplicationHiredListener@handle  ← DUPLICATE!
+  ⇂ App\Listeners\ApplicationRejectedListener@handle  ← DUPLICATE!
+```
+
+**Solution for Laravel 11+:**
+
+**Option 1 (Recommended):** Use auto-discovery, remove manual registration
+
+```php
+// app/Providers/AppServiceProvider.php or EventServiceProvider.php
+public function boot(): void
+{
+    // ✅ DO NOTHING - Laravel will auto-discover listeners in app/Listeners/
+}
+```
+
+**Option 2:** Disable auto-discovery, use manual registration only
+
+In `bootstrap/app.php`:
+
+```php
+return Application::configure(basePath: dirname(__DIR__))
+    ->withEvents(discover: false)  // ← Disable auto-discovery
+    ->create();
+```
+
+Then register manually in `AppServiceProvider`:
+
+```php
+use DLogicSolutions\FilamentAdvancedStates\Events\AdvancedStateTransitioned;
+use App\Listeners\ApplicationHiredListener;
+use Illuminate\Support\Facades\Event;
+
+public function boot(): void
+{
+    Event::listen(
+        AdvancedStateTransitioned::class,
+        ApplicationHiredListener::class
+    );
+}
+```
+
+**For Laravel 10 and Earlier:**
+
+Laravel 10 does NOT have automatic listener discovery. You MUST manually register:
+
+```php
+// app/Providers/EventServiceProvider.php
+protected $listen = [
+    AdvancedStateTransitioned::class => [
+        ApplicationHiredListener::class,
+        ApplicationRejectedListener::class,
+    ],
+];
+```
+
+**Complete Example - Safe Listener Implementation:**
+
+```php
+<?php
+
+namespace App\Listeners;
+
+use DLogicSolutions\FilamentAdvancedStates\Events\AdvancedStateTransitioned;
+use App\Models\JobApplication;
+use Illuminate\Support\Facades\Log;
+
+class ApplicationHiredListener
+{
+    /**
+     * Handle the event.
+     */
+    public function handle(AdvancedStateTransitioned $event): void
+    {
+        // Guard: Only process specific models
+        if (!$event->model instanceof JobApplication) {
+            return;
+        }
+
+        // Guard: Only process specific transitions
+        if ($event->toState !== 'hired') {
+            return;
+        }
+
+        $application = $event->model;
+
+        try {
+            // Your business logic here
+            $department = $application->job->department;
+            $department->increment('employee_count');
+
+            Log::info("Employee hired", [
+                'application_id' => $application->id,
+                'department' => $department->name,
+            ]);
+
+        } catch (\Exception $e) {
+            // Log but don't block the transition
+            Log::error("Failed to update employee count", [
+                'error' => $e->getMessage(),
+                'application_id' => $application->id,
+            ]);
+        }
+    }
+}
+```
+
+**Key Takeaways:**
+
+1. ✅ Check `php artisan event:list` to verify listeners appear only once
+2. ✅ For Laravel 11+: Use auto-discovery OR manual registration, not both
+3. ✅ Always guard your listeners (check model type and state)
+4. ✅ Wrap side effects in try-catch to prevent blocking transitions
+5. ⚠️ If you see duplicate behavior (counters incrementing by 2), check for double-registration
+
+**Troubleshooting:**
+
+**Problem:** Counter increments by 2, notifications created twice
+**Cause:** Listener registered twice
+**Solution:** Run `php artisan event:list` and remove duplicate registration
+
+**Problem:** Listener not firing at all
+**Cause:** Not registered (Laravel 10 or auto-discovery disabled)
+**Solution:** Register manually in EventServiceProvider or enable auto-discovery
+
 ---
 
 ### Common Event Patterns
@@ -2548,6 +2877,267 @@ class Order extends Model
 - `getDefaultState(): ?string` - Override to set the default state
 - `getTransitionRules(): array` - Override to define custom validation rules
 - `getStateAttributeName(): string` - Override to use a different column name (default: 'state')
+
+---
+
+#### Using Advanced States with Livewire Forms (Create/Edit Pages)
+
+**IMPORTANT:** If you're using Filament's **create or edit forms** (not just table actions), you must configure your model to prevent Livewire serialization issues.
+
+##### The Issue
+
+When using create/edit forms, Livewire attempts to serialize the `state` attribute for form hydration. The `DynamicAdvancedState` object implements `Wireable` but returns a string from `toLivewire()`, which causes a serialization error:
+
+```
+foreach() argument must be of type array|object, string given
+```
+
+This error occurs specifically when:
+- Navigating to edit pages (`/resource/1/edit`)
+- Creating new records with forms
+- Any Livewire component that hydrates the model
+
+##### The Solution
+
+**Option 1: Hide the state attribute (Recommended)**
+
+Add the `state` attribute to the `$hidden` array in your model:
+
+```php
+class Order extends Model
+{
+    use HasAdvancedStates;
+
+    protected $fillable = [
+        'customer_name',
+        'total_amount',
+        // DO NOT include 'state' here
+    ];
+
+    protected $hidden = [
+        'state',  // ← Add this to prevent Livewire serialization
+    ];
+
+    protected function getDefaultState(): ?string
+    {
+        return 'draft';
+    }
+
+    public function getTransitionRules(): array
+    {
+        return [
+            new OrderMustHavePaymentRule(),
+        ];
+    }
+}
+```
+
+**Why this works:**
+- The `state` attribute is excluded from Livewire's serialization process
+- State transitions still work perfectly via `TransitionStateAction`
+- The state is still visible in tables via `formatStateUsing()`
+- Users cannot directly manipulate state through form fields (which is correct - states should only change via controlled transitions)
+
+**Option 2: Remove state from fillable**
+
+If you don't want to use `$hidden`, simply ensure `state` is NOT in the `$fillable` array:
+
+```php
+class Order extends Model
+{
+    use HasAdvancedStates;
+
+    protected $fillable = [
+        'customer_name',
+        'total_amount',
+        // 'state' is NOT here - this is correct
+    ];
+}
+```
+
+**Important Notes:**
+- States should **never** be mass-assignable
+- The `HasAdvancedStates` trait manages state persistence automatically
+- State changes should **only** occur through:
+    - `transitionTo()` method
+    - `TransitionStateAction` in Filament
+    - Programmatic transitions via the trait
+
+##### Demo vs Production Forms
+
+The package's **Demo resources** use a **list-only** approach:
+
+```php
+// Demo approach - NO create/edit pages
+public static function getPages(): array
+{
+    return [
+        'index' => Pages\ListDemoOrders::route('/'),
+    ];
+}
+```
+
+The Demo uses **custom modal actions** for all interactions, so it never encounters this Livewire issue.
+
+If your application needs **full CRUD** with create/edit pages:
+
+```php
+// Production approach - WITH create/edit pages
+public static function getPages(): array
+{
+    return [
+        'index' => Pages\ListOrders::route('/'),
+        'create' => Pages\CreateOrder::route('/create'),  // ← Needs $hidden fix
+        'edit' => Pages\EditOrder::route('/{record}/edit'),  // ← Needs $hidden fix
+    ];
+}
+```
+
+**You must use one of the solutions above** to prevent the Livewire serialization error.
+
+##### Complete Working Example
+
+```php
+<?php
+
+namespace App\Models;
+
+use App\Rules\OrderMustHavePaymentRule;
+use DLogicSolutions\FilamentAdvancedStates\Traits\HasAdvancedStates;
+use Illuminate\Database\Eloquent\Model;
+
+class Order extends Model
+{
+    use HasAdvancedStates;
+
+    protected $fillable = [
+        'order_number',
+        'customer_name',
+        'customer_email',
+        'total_amount',
+        'notes',
+        // DO NOT include 'state' - it's managed by the trait
+    ];
+
+    protected $hidden = [
+        'state',  // ← CRITICAL for Livewire forms
+    ];
+
+    protected $casts = [
+        'total_amount' => 'decimal:2',
+    ];
+
+    protected function getDefaultState(): ?string
+    {
+        return 'draft';
+    }
+
+    public function getTransitionRules(): array
+    {
+        return [
+            new OrderMustHavePaymentRule(),
+        ];
+    }
+}
+```
+
+**Filament Resource (with create/edit pages):**
+
+```php
+<?php
+
+namespace App\Filament\Resources;
+
+use App\Models\Order;
+use DLogicSolutions\FilamentAdvancedStates\Filament\Actions\TransitionStateAction;
+use Filament\Forms;
+use Filament\Resources\Resource;
+use Filament\Tables;
+
+class OrderResource extends Resource
+{
+    protected static ?string $model = Order::class;
+
+    public static function form(Forms\Form $form): Forms\Form
+    {
+        return $form
+            ->schema([
+                Forms\Components\TextInput::make('order_number')
+                    ->required(),
+                Forms\Components\TextInput::make('customer_name')
+                    ->required(),
+                Forms\Components\TextInput::make('customer_email')
+                    ->email()
+                    ->required(),
+                Forms\Components\TextInput::make('total_amount')
+                    ->numeric()
+                    ->prefix('$')
+                    ->required(),
+                Forms\Components\Textarea::make('notes'),
+                // DO NOT add a form field for 'state'
+                // States are managed via TransitionStateAction
+            ]);
+    }
+
+    public static function table(Tables\Table $table): Tables\Table
+    {
+        return $table
+            ->columns([
+                Tables\Columns\TextColumn::make('order_number')
+                    ->searchable(),
+                Tables\Columns\TextColumn::make('state')
+                    ->formatStateUsing(function (string $state, Order $record) {
+                        $stateRepo = app(\DLogicSolutions\FilamentAdvancedStates\Services\AdvancedStateRepository::class);
+                        $stateModel = $stateRepo->findByIdentifier(get_class($record), $state);
+
+                        if (!$stateModel) {
+                            return \DLogicSolutions\FilamentAdvancedStates\Support\TailwindColorHelper::renderBadge($state, 'gray-500');
+                        }
+
+                        return \DLogicSolutions\FilamentAdvancedStates\Support\TailwindColorHelper::renderStateBadge($stateModel);
+                    })
+                    ->sortable(),
+                Tables\Columns\TextColumn::make('total_amount')
+                    ->money('USD'),
+            ])
+            ->actions([
+                TransitionStateAction::make(),  // ← Handles state changes
+                Tables\Actions\EditAction::make(),
+            ]);
+    }
+
+    public static function getPages(): array
+    {
+        return [
+            'index' => Pages\ListOrders::route('/'),
+            'create' => Pages\CreateOrder::route('/create'),  // ← Works with $hidden fix
+            'edit' => Pages\EditOrder::route('/{record}/edit'),  // ← Works with $hidden fix
+        ];
+    }
+}
+```
+
+##### Troubleshooting
+
+**Error:** `foreach() argument must be of type array|object, string given`
+
+**Cause:** The `state` attribute is being serialized by Livewire
+
+**Solutions:**
+1. Add `'state'` to `protected $hidden` array in your model
+2. Ensure `'state'` is NOT in `protected $fillable` array
+3. Run `php artisan optimize:clear` after making changes
+4. Clear browser cache and reload
+
+**Error:** States not transitioning
+
+**Cause:** Unrelated to Livewire issue - check your transition rules and registry
+
+**Solutions:**
+1. Use "Check Rules" action to see why transitions are blocked
+2. Verify transitions are configured in the database
+3. Check your `getTransitionRules()` implementation
+
 
 ### Querying Models by State (Eloquent Scopes)
 

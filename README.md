@@ -148,6 +148,16 @@ Rapid onboarding with zero friction.
 
 ---
 
+### 🌍 Multi-Language Support
+Ship globally, communicate locally.
+
+The package includes translations for **10 languages** out of the box:
+English, Czech, German, Spanish, French, Italian, Dutch, Polish, Portuguese (Brazil), and Slovak.
+
+All UI elements are fully translatable — navigation labels, form fields, table columns, modals, notifications, and more. Easily publish and customize translations or add your own languages.
+
+---
+
 ## 🧱 Built on Rock-Solid Foundations
 - Powered by **Spatie Model States**
 - Designed specifically for **Filament**
@@ -377,6 +387,76 @@ The Create State form will automatically detect and display configuration errors
 3. Ensuring all aliases are unique
 4. Verifying all models use the `HasAdvancedStates` trait
 5. Running `php artisan config:clear`
+
+## Translations
+
+The package ships with full translation support for all UI elements — navigation labels, form fields, table columns, modals, action buttons, notifications, and more.
+
+### Supported Languages
+
+Out of the box, the package includes translations for **10 languages**:
+
+| Language | Locale Code |
+|----------|-------------|
+| English | `en` |
+| Czech | `cs` |
+| German | `de` |
+| Spanish | `es` |
+| French | `fr` |
+| Italian | `it` |
+| Dutch | `nl` |
+| Polish | `pl` |
+| Portuguese (Brazil) | `pt_BR` |
+| Slovak | `sk` |
+
+### Publishing Translation Files
+
+To customize existing translations, publish them to your application:
+
+```bash
+php artisan vendor:publish --tag=filament-advanced-states-translations
+```
+
+This will copy all translation files to `lang/vendor/filament-advanced-states/`. You can then edit any language file to match your application's terminology.
+
+### Customizing Translations
+
+After publishing, edit the files in `lang/vendor/filament-advanced-states/{locale}/messages.php`. For example, to customize English translations:
+
+```php
+// lang/vendor/filament-advanced-states/en/messages.php
+return [
+    'navigation' => [
+        'group' => 'Workflow States',  // Custom group name
+        'states' => 'State Definitions',
+        // ...
+    ],
+    // ...
+];
+```
+
+### Adding New Languages
+
+To add support for a new language:
+
+1. **Create a new language directory** in `lang/vendor/filament-advanced-states/`:
+   ```bash
+   mkdir -p lang/vendor/filament-advanced-states/ja
+   ```
+
+2. **Copy an existing language file** as a starting point:
+   ```bash
+   cp lang/vendor/filament-advanced-states/en/messages.php lang/vendor/filament-advanced-states/ja/messages.php
+   ```
+
+3. **Translate all strings** in the new `messages.php` file to your target language.
+
+4. **Clear the translation cache:**
+   ```bash
+   php artisan cache:clear
+   ```
+
+The package will automatically detect and use your new language when Laravel's locale matches the directory name.
 
 ## Usage
 
